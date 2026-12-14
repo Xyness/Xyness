@@ -1,51 +1,30 @@
-<div align="center">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg">
-  <img src="assets/wordmark-light.svg" alt="Xyness" width="144">
+  <img src="assets/wordmark-light.svg" alt="Xyness" width="132">
 </picture>
 
-<br>
+I'm a computer science student, specialising in big data and AI. I write and sell Minecraft server software under the name Celestis, and the other projects here exist because I wanted them.
 
-Student in computer science, big data and AI.<br>
-Most of what's here exists because I wanted it to.
+## Minecraft
 
-<sub>Python, TypeScript, Rust, Java, SQL, Bash</sub>
+[Prism](https://prism.celestis.dev) is a Minecraft 26.4 server built on CanvasMC and Folia, where each region of the world ticks on its own core. Plugins made for Paper or Folia run on it, datapacks keep their functions, and the whole server is run from a dashboard in the browser.
 
-<br>
+[SimpleClaimSystem](https://github.com/Xyness/SimpleClaimSystem) lets players claim land chunk by chunk. It's free, it has passed 100,000 downloads, and [bStats](https://bstats.org/plugin/bukkit/SimpleClaimSystem/21435) counts it on about 500 servers.
 
-[xyness.github.io](https://xyness.github.io/) &nbsp;&nbsp; [xyness@icloud.com](mailto:xyness@icloud.com)
+The other plugins are on [celestis.dev](https://celestis.dev). [SimpleClaimSystem2](https://celestis.dev/plugins/simpleclaimsystem2) gives each member of a claim a role. [XCore](https://github.com/Xyness/XCore) is a free core that six plugins are built on: [XBans](https://celestis.dev/plugins/xbans), [XAuctionHouse](https://celestis.dev/plugins/xauctionhouse), [XLogin](https://celestis.dev/plugins/xlogin), [XAntiLag](https://celestis.dev/plugins/xantilag), [XShop](https://celestis.dev/plugins/xshop) and [XPass](https://celestis.dev/plugins/xpass).
 
-</div>
+## Security
 
-### Projects
+[Phantom](https://github.com/Xyness/Phantom) maps the attack surface of a host or a whole network from the terminal, offline, with a port scanner written in Rust.
 
-<table>
-<tr><td><b><a href="https://github.com/Xyness/Sentinel">Sentinel</a></b></td><td>Anomaly detection on live crypto trades: Kafka into Spark into an Isolation Forest, results in the terminal</td></tr>
-<tr><td><b><a href="https://github.com/Xyness/Phantom">Phantom</a></b></td><td>The attack surface of a host, mapped from the terminal, with a Rust port scanner underneath</td></tr>
-<tr><td><b><a href="https://github.com/Xyness/SysAudit">SysAudit</a></b></td><td>A security audit of the machine you're on: a score out of 100 and one HTML report that opens offline</td></tr>
-<tr><td><b><a href="https://github.com/Xyness/GitPulse">GitPulse</a></b></td><td>A GitHub profile as a constellation of repos, a heatmap and a year in review. <a href="https://git-pulse-virid.vercel.app">Live</a></td></tr>
-<tr><td><b><a href="https://github.com/Xyness/SimpleClaimSystem">SimpleClaimSystem</a></b></td><td>Chunk-based land protection for Minecraft servers, in Java. 100k+ downloads, running on <a href="https://bstats.org/plugin/bukkit/SimpleClaimSystem/21435">about 500 servers</a></td></tr>
-</table>
+[SysAudit](https://github.com/Xyness/SysAudit) audits the security of the machine it runs on, on Windows, Linux or macOS, and sums it up in a score out of 100 and one HTML report.
 
-<details>
-<summary><b>The other Minecraft projects</b></summary>
+## Data and AI
 
-<br>
+[Sentinel](https://github.com/Xyness/Sentinel) looks for anomalies in live crypto trades. Kafka carries the trades, Spark turns them into rolling features, and an Isolation Forest decides what looks wrong.
 
-The rewrite of the claim plugin, a framework with its own addons, and a server of my own, all in
-Java. It's the corner of programming I keep coming back to.
+[Archer](https://github.com/Xyness/Archer) recognises faces in the browser, with InsightFace behind a FastAPI backend, and keeps a log of every face it sees.
 
-<table>
-<tr><td><b><a href="https://prism.celestis.dev">Prism</a></b></td><td>A Minecraft server where each region of the world ticks on its own core, built on CanvasMC and Folia</td></tr>
-<tr><td><b><a href="https://celestis.dev/plugins/simpleclaimsystem2">SimpleClaimSystem 2</a></b></td><td>The rewrite, built around roles per claim instead of one permission list</td></tr>
-<tr><td><b><a href="https://github.com/Xyness/XCore">XCore</a></b></td><td>The framework the rest sit on: caches, cross-server sync, addons, YAML GUIs, economy</td></tr>
-<tr><td><b><a href="https://celestis.dev/plugins/xbans">XBans</a></b></td><td>Bans and mutes, alt detection, and a Bayesian classifier that reads chat through obfuscation</td></tr>
-<tr><td><b><a href="https://celestis.dev/plugins/xauctionhouse">XAuctionHouse</a></b></td><td>Fixed-price listings and live auctions, in any currency XCore knows about</td></tr>
-<tr><td><b><a href="https://celestis.dev/plugins/xlogin">XLogin</a></b></td><td>Premium accounts log in with their skin and the rest register, with 2FA and sessions shared across servers</td></tr>
-<tr><td><b><a href="https://celestis.dev/plugins/xantilag">XAntiLag</a></b></td><td>Caps what a chunk can hold, and a TPS monitor that steps up optimisation as the server degrades</td></tr>
-<tr><td><b><a href="https://celestis.dev/plugins/xshop">XShop</a></b></td><td>A server shop with an audit that finds the price loops players could use to print money</td></tr>
-<tr><td><b><a href="https://celestis.dev/plugins/xpass">XPass</a></b></td><td>A season pass with daily missions and two reward tracks, where farms and AFK players earn nothing</td></tr>
-</table>
+[GitPulse](https://github.com/Xyness/GitPulse) draws a GitHub profile as a constellation of repos, with a heatmap and a year in review. You can [try it on your own profile](https://git-pulse-virid.vercel.app).
 
-</details>
+You can reach me through [xyness.github.io](https://xyness.github.io) or at xyness@icloud.com.
